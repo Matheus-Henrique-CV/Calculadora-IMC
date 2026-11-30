@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon">
+    <title>Calculadora de IMC</title>
+</head>
+<body>
+    <main id="container">
+        <img src="images/personal_trainer.svg" alt="" class="calculator-img">
+        
+        <div id="calculator">
+            <h1 class="calculator-title">Calculadora de <span>IMC</span></h1>
+            <p class="calculator-description">Descubra seu índice de massa corporal para controlar sua saúde</p>
+            <form action="" id="form" class="form-container">
+                <label for="height">
+                    <i class="fa-solid fa-tree"></i>
+                    Altura em metros
+                </label>
+                <input id="height" type="number" placeholder="Digite sua altura" name="height" step="any" required>
+            
+                <label for="weight">
+                    <i class="fa-solid fa-hippo"></i>
+                    Peso em kg
+                </label>
+                <input id="weight" type="number" placeholder="Digite seu peso" name="weight" step="any" required>
+
+                <div class="form-button">
+                    <button class="btn-default" type="submit">Calcular</button>
+                </div>  
+            </form>
+
+            <div id="infos" class="hidden">
+                <div id="result">
+                    <div id="imc">
+                        <span>Seu IMC:</span>
+                        <span id="value"></span>
+                    </div>
+                    <div id="description"></div>
+                    <div id="suggestion"></div>
+                </div>
+
+                <div id="more_infos">
+                    <a href="https://mundoeducacao.uol.com.br/saude-bem-estar/imc.htm" target="_blank">
+                        Mais informações sobre IMC 
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
