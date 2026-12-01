@@ -197,7 +197,7 @@ body {
 
     .calculator-img {
         width: 70%;
-    }
+        max-width: 300px;
 
     .calculator-title {
         font-size: 2rem;
